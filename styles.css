@@ -569,3 +569,31 @@ html, body{
   }
   .trust-section .service-grid.trust-grid > .service:last-child{border-right:0}
 }
+
+/* Planes de supervisión */
+.pricing{padding:76px 0 70px;background:var(--beige);border-top:1px solid var(--line)}
+.pricing-head{text-align:center;max-width:680px;margin:0 auto 44px}
+.pricing-head h2{font:500 40px/1.12 "Playfair Display",Georgia,serif;letter-spacing:-.02em;color:var(--ink);margin:0 0 16px}
+.pricing-head h2 em{font-style:italic;color:var(--blue)}
+.pricing-head p{font-size:12.5px;line-height:1.8;letter-spacing:.06em;text-transform:uppercase;color:#75807f;margin:0}
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.plan{position:relative;background:var(--paper);border:1px solid var(--line);padding:38px 32px 32px;display:flex;flex-direction:column}
+.plan-name{font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:#75807f;margin-bottom:18px}
+.plan-price{font:500 52px/1 "Playfair Display",Georgia,serif;color:var(--ink)}
+.plan-price span{font:400 14px Inter,Arial,sans-serif;color:var(--muted)}
+.plan-visits{font:italic 500 16px "Playfair Display",Georgia,serif;color:var(--blue);margin:10px 0 24px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.plan ul{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:11px}
+.plan li{font-size:12.5px;line-height:1.55;color:#5e6869;padding-left:20px;position:relative}
+.plan li:before{content:"—";position:absolute;left:0;color:var(--blue)}
+.plan-cta{margin-top:auto;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);text-decoration:none;border-top:1px solid var(--line);padding-top:18px}
+.plan-featured{background:var(--ink);border-color:var(--ink);color:#fff;box-shadow:0 24px 48px rgba(24,56,70,.18)}
+.plan-featured .plan-name{color:#c8d6d6}
+.plan-featured .plan-price{color:#fff}
+.plan-featured .plan-price span{color:#c8d6d6}
+.plan-featured .plan-visits{color:#e8dfca;border-bottom-color:rgba(255,255,255,.22)}
+.plan-featured li{color:#dce5e4}
+.plan-featured li:before{color:#e8dfca}
+.plan-featured .plan-cta{color:#fff;border-top-color:rgba(255,255,255,.22)}
+.plan-badge{position:absolute;top:-11px;left:50%;transform:translateX(-50%);background:var(--blue);color:#fff;font-size:8.5px;letter-spacing:.26em;text-transform:uppercase;padding:6px 14px;white-space:nowrap}
+.pricing-note{text-align:center;font-size:11.5px;line-height:1.7;color:var(--muted);max-width:620px;margin:34px auto 0}
+@media(max-width:900px){.pricing-grid{grid-template-columns:1fr}.pricing-head h2{font-size:32px}}
